@@ -75,3 +75,10 @@ app/src/main/java/com/memorelle/app/
    .\gradlew.bat assembleDebug
    ```
    Output APK: `app/build/outputs/apk/debug/app-debug.apk`
+
+---
+
+## Demo Video
+
+- [Watch App Screen Recording (`Screen_recording_20261207_194851.webm`)](https://github.com/abdullasibghat/Dimensia/releases/tag/v1.0.0) *(hosted in GitHub Releases due to GitHub's 100 MB git push limit)*
+

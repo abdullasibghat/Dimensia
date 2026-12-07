@@ -22,5 +22,6 @@ local.properties
 .DS_Store
 Thumbs.db
 
-# Proposal docs (optional - keep or ignore as needed)
+# Proposal docs & large recordings (upload >100MB videos to GitHub Releases)
 *.tmp
+*.webm
