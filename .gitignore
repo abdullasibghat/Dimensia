@@ -1,0 +1,26 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration & keys
+local.properties
+*.jks
+*.keystore
+
+# IDE files
+.idea/
+*.iml
+.kotlin/
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Proposal docs (optional - keep or ignore as needed)
+*.tmp
