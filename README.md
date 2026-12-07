@@ -80,5 +80,7 @@ app/src/main/java/com/memorelle/app/
 
 ## Demo Video
 
-- [Watch App Screen Recording (`Screen_recording_20261207_194851.webm`)](https://github.com/abdullasibghat/Dimensia/releases/tag/v1.0.0) *(hosted in GitHub Releases due to GitHub's 100 MB git push limit)*
+<video src="demo/memorelle-demo.mp4" controls width="360"></video>
+
+- [Download / Watch App Screen Recording (`demo/memorelle-demo.mp4`)](demo/memorelle-demo.mp4)
 
